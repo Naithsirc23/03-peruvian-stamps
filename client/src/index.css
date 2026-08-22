@@ -88,6 +88,145 @@
     background-size: 5px 5px;
     clip-path: polygon(0 0, 100% 0, 100% 97%, 98% 98%, 96% 97%, 94% 98%, 92% 97%, 90% 98%, 88% 97%, 86% 98%, 84% 97%, 82% 98%, 80% 97%, 78% 98%, 76% 97%, 74% 98%, 72% 97%, 70% 98%, 68% 97%, 66% 98%, 64% 97%, 62% 98%, 60% 97%, 58% 98%, 56% 97%, 54% 98%, 52% 97%, 50% 98%, 48% 97%, 46% 98%, 44% 97%, 42% 98%, 40% 97%, 38% 98%, 36% 97%, 34% 98%, 32% 97%, 30% 98%, 28% 97%, 26% 98%, 24% 97%, 22% 98%, 20% 97%, 18% 98%, 16% 97%, 14% 98%, 12% 97%, 10% 98%, 8% 97%, 6% 98%, 4% 97%, 2% 98%, 0 97%);
   }
+
+  .pwa-shell {
+    background-image: radial-gradient(rgba(22, 58, 82, 0.04) 0.7px, transparent 0.7px);
+    background-size: 6px 6px;
+  }
+
+  .pwa-bottom-nav {
+    padding-bottom: max(0.6rem, env(safe-area-inset-bottom));
+  }
+
+  .pwa-mini-stamp,
+  .pwa-hero-stamp {
+    border: 1px solid currentColor;
+    border-radius: 9999px;
+    outline: 1px dashed currentColor;
+    outline-offset: -5px;
+    transform: rotate(-7deg);
+  }
+
+  .pwa-hero-stamp {
+    outline-offset: -7px;
+  }
+
+  .pwa-stamp-card {
+    background-image: radial-gradient(rgba(22, 58, 82, 0.05) 0.6px, transparent 0.6px);
+    background-size: 5px 5px;
+    clip-path: polygon(0 0, 100% 0, 100% 97%, 97% 99%, 94% 97%, 91% 99%, 88% 97%, 85% 99%, 82% 97%, 79% 99%, 76% 97%, 73% 99%, 70% 97%, 67% 99%, 64% 97%, 61% 99%, 58% 97%, 55% 99%, 52% 97%, 49% 99%, 46% 97%, 43% 99%, 40% 97%, 37% 99%, 34% 97%, 31% 99%, 28% 97%, 25% 99%, 22% 97%, 19% 99%, 16% 97%, 13% 99%, 10% 97%, 7% 99%, 4% 97%, 1% 99%, 0 97%);
+  }
+
+  .pwa-stamp-frame {
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(22, 58, 82, 0.14);
+    pointer-events: none;
+  }
+
+  .pwa-landmark {
+    position: absolute;
+    right: 13px;
+    top: 35px;
+    width: 53%;
+    height: 76px;
+    opacity: 0.22;
+    pointer-events: none;
+  }
+
+  .pwa-landmark::before,
+  .pwa-landmark::after {
+    content: "";
+    position: absolute;
+    display: block;
+  }
+
+  .pwa-landmark--lima::before {
+    inset: 4px 0 0 auto;
+    width: 100%;
+    background: linear-gradient(140deg, transparent 0 42%, #163A52 42.5% 45%, transparent 45.5% 55%, #163A52 55.5% 58%, transparent 58.5%), repeating-linear-gradient(90deg, transparent 0 13px, #163A52 13px 15px, transparent 15px 22px);
+  }
+
+  .pwa-landmark--lima::after {
+    right: 7px;
+    bottom: 0;
+    width: 50px;
+    height: 44px;
+    border: 2px solid #163A52;
+    border-bottom: 0;
+    border-radius: 30px 30px 0 0;
+  }
+
+  .pwa-landmark--huacachina::before {
+    right: 0;
+    bottom: 3px;
+    width: 100%;
+    height: 48px;
+    border-radius: 100% 0 0 0;
+    border-top: 3px solid #D66B4B;
+    box-shadow: 22px 12px 0 -1px #D66B4B, 42px 22px 0 -1px #D66B4B;
+    transform: skewX(-18deg);
+  }
+
+  .pwa-landmark--huacachina::after {
+    left: 25%;
+    bottom: 0;
+    width: 35px;
+    height: 13px;
+    border: 2px solid #D66B4B;
+    border-radius: 50%;
+  }
+
+  .pwa-landmark--paracas::before {
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 46px;
+    background: repeating-linear-gradient(8deg, transparent 0 9px, #5A735B 9px 11px, transparent 11px 19px);
+    clip-path: polygon(0 100%, 8% 58%, 20% 70%, 34% 30%, 48% 64%, 64% 18%, 82% 74%, 100% 36%, 100% 100%);
+  }
+
+  .pwa-landmark--paracas::after {
+    right: 18%;
+    top: 4px;
+    width: 19px;
+    height: 19px;
+    border: 2px solid #5A735B;
+    border-radius: 50%;
+  }
+
+  .pwa-landmark--ica::before {
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 48px;
+    background: radial-gradient(ellipse at 20% 100%, transparent 0 26%, #C89C4D 27% 29%, transparent 30% 43%, #C89C4D 44% 46%, transparent 47% 62%, #C89C4D 63% 65%, transparent 66%);
+  }
+
+  .pwa-landmark--ica::after {
+    right: 21%;
+    top: 4px;
+    width: 23px;
+    height: 23px;
+    border: 2px solid #C89C4D;
+    border-radius: 50%;
+  }
+
+  .pwa-validation {
+    border: 1px solid rgba(22, 58, 82, 0.22);
+    border-radius: 9999px;
+    padding: 2px 5px;
+  }
+
+  .pwa-validation.is-valid {
+    color: #D66B4B;
+    border-color: #D66B4B;
+    transform: rotate(-4deg);
+  }
+
+  .pwa-brand-mark {
+    box-shadow: inset 0 0 0 4px rgba(22, 58, 82, 0.03);
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

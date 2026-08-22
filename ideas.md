@@ -83,3 +83,9 @@ El símbolo será un **sol geométrico incompleto inscrito en un marco de sello*
 ## Decisiones de contenido para el prototipo
 
 La página no afirmará que ya opera en un aeropuerto ni atribuirá una alianza a una aerolínea. En su lugar, presentará el proyecto como una **primera edición en preparación** y solicitará interés de viajeros y posibles aliados. Los controles de formulario serán demostrativos mientras no haya un sistema de captura de datos configurado.
+
+## Style Decisions
+
+- La PWA prioriza siempre el símbolo y wordmark de **Peruvian Stamps**; “pasaporte” describe el módulo, no reemplaza la marca.
+- Las estampas digitales se presentan como **fichas de archivo**: cada una combina pista geográfica, edición/serie, coordenadas y marca de validación.
+- Las llamadas principales deben sonar a ritual de descubrimiento: por ejemplo, “Marca tu próxima ruta”, no etiquetas genéricas de aplicación.

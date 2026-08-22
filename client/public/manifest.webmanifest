@@ -1,0 +1,18 @@
+{
+  "name": "Peruvian Stamps — Pasaporte digital",
+  "short_name": "Peruvian Stamps",
+  "description": "Colecciona rutas, sellos y recuerdos del Perú.",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E7",
+  "theme_color": "#163A52",
+  "icons": [
+    {
+      "src": "/manus-storage/peruvian-stamps-mark_1a3a502b.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

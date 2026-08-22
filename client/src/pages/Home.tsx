@@ -90,6 +90,7 @@ export default function Home() {
           <button onClick={() => jumpTo("registro")} className="hidden items-center gap-2 rounded-full bg-[#163A52] px-5 py-3 font-mono text-[10px] uppercase tracking-[0.13em] text-[#F5F0E7] transition-transform duration-200 hover:bg-[#0d293c] active:scale-[0.97] sm:flex">
             Avisarme del lanzamiento <ArrowUpRight size={14} />
           </button>
+          <a href="/app" className="hidden rounded-full border border-[#163A52]/15 px-4 py-3 font-mono text-[10px] uppercase tracking-[0.11em] text-[#163A52] transition-colors hover:border-[#D6513D] hover:text-[#D6513D] xl:inline-flex">Abrir pasaporte</a>
           <button onClick={() => setMenuOpen((open) => !open)} className="grid h-10 w-10 place-items-center rounded-full border border-[#163A52]/15 md:hidden" aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}>
             {menuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
